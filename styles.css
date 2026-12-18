@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+body{margin:auto;max-width:1060px;padding:0 5%;background:#151e26;color:#f4f3ed;font:16px/1.6 system-ui,sans-serif}
+nav,header,h2,article{display:flex;align-items:center}
+nav{gap:26px;padding:22px 0;border-bottom:1px solid #41505c;font-size:14px}
+button{margin-left:auto;background:transparent;color:inherit;border:1px solid #869aa6;padding:8px 14px;border-radius:4px;font:inherit;cursor:pointer}
+a,summary{color:#c6dfee;text-decoration:none}
+a:hover,button:hover,summary:hover{color:#efac79}
+header{padding:60px 0;gap:4%}
+svg{width:26%;flex:none}
+small,i{font:600 13px monospace;letter-spacing:2px;text-transform:uppercase;color:#efac79}
+h1,h2{font:normal clamp(38px,5.2vw,64px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:16px 0}
+strong{font-size:clamp(17px,2vw,21px);font-weight:500;color:#90cdbf}
+p{color:#c4cdd4;margin:6px 0 0}
+header p{margin:20px 0;max-width:61ch}
+header a{font:14px monospace}
+section{padding:20px 0;border-top:1px solid #495862}
+h2{font-size:clamp(28px,4vw,36px);color:#c6dfee;gap:18px;position:sticky;top:0;background:#151e26;padding:14px 0;margin:0 0 8px;z-index:1}
+article{align-items:flex-start;gap:3%;padding:16px 0;overflow-wrap:anywhere}
+article+article{border-top:1px solid #293844}
+article span{width:23%;flex:none;color:#90cdbf;font-size:14px;padding-top:3px}
+h3{font-size:17px;font-weight:600;line-height:1.45;margin:0}
+summary{cursor:pointer;padding:10px 0;font-size:15px}
+summary b,details[open] summary span{display:none}
+details[open] summary b{display:inline;font-weight:400}
+footer{padding:28px 0;text-align:right}
+@media(max-width:740px){
+nav{flex-wrap:wrap;gap:12px;font-size:13px}
+button{margin:0}
+header{position:relative;padding:38px 0}
+svg{position:absolute;width:72px;right:0;top:30px}
+h1{max-width:75%}
+article{display:block}
+article span{display:block;width:auto;margin-bottom:6px}
+}
+@media print{
+body{padding:0;background:white;font-size:10pt}
+body *{color:black!important}
+nav,svg,summary,footer{display:none}
+header,section,article{padding:6px 0}
+h1{font-size:28pt}
+h2{position:static;background:white;font-size:18pt;break-after:avoid}
+h3{font-size:11pt}
+article{display:block;break-inside:avoid}
+article span{width:auto;font-size:9pt}
+}

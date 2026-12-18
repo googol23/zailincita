@@ -1,0 +1,1137 @@
+{
+  "profile": {
+    "name": "Zailín Pérez Zaldívar",
+    "brief": "Historiadora, investigadora y emprendedora",
+    "orcid": "0000-0003-1097-1591",
+    "bio": "Investigo la historia de Cuba y trabajo en educación infantil con perspectiva de género y derechos humanos. En 2023 fundé Los colores de ISA, donde niñas y niños exploran sus emociones y aprenden a cuidar el medioambiente a través del juego."
+  },
+  "sections": [
+    {
+      "name": "Experiencia profesional",
+      "show": 5,
+      "entries": [
+        {
+          "date": "Jul 2023 – presente",
+          "title": "Los colores de ISA",
+          "detail": "Fundadora y directora. Administra el proyecto, gestiona sus redes sociales y organiza talleres para la infancia y las familias."
+        },
+        {
+          "date": "Sep 2020 – 2023",
+          "title": "Centro Nacional de Educación Sexual",
+          "detail": "Investigadora y gestora de ciencia, tecnología e innovación (2022–2023). Participó en un estudio con el UNFPA sobre sexualidades y prácticas sexuales adolescentes."
+        },
+        {
+          "date": "Dic 2013 – 2020",
+          "title": "Instituto de Historia de Cuba",
+          "detail": "Investigadora. Dirigió el Equipo de Colonia de mayo a julio de 2016."
+        },
+        {
+          "date": "Ene – jul 2013",
+          "title": "Universidad de Holguín · Sede Celia Sánchez Manduley",
+          "detail": "Profesora de Historia de América Latina y el Caribe II y vicepresidenta de la Cátedra Honorífica Benito Juárez."
+        },
+        {
+          "date": "Sep 2012 – ene 2013",
+          "title": "Universidad de Holguín · Sede Oscar Lucero Moya",
+          "detail": "Profesora de Historia de Cuba y del curso especial José Martí."
+        }
+      ]
+    },
+    {
+      "name": "Formación académica",
+      "show": 4,
+      "entries": [
+        {
+          "date": "2015",
+          "title": "Maestría en Historia y Cultura en Cuba",
+          "detail": ""
+        },
+        {
+          "date": "2012",
+          "title": "Licenciatura en Historia",
+          "detail": "Universidad de Holguín «Oscar Lucero Moya» · Cuba"
+        },
+        {
+          "date": "10 junio al 12 agosto 2022",
+          "title": "Diplomado Derechos Humanos, Reparación Integral y acceso a la justicia.",
+          "detail": ""
+        },
+        {
+          "date": "10 enero 2013/18 abril 2013",
+          "title": "Diplomado en Docencia Universitaria",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "Investigación y gestión",
+      "show": 0,
+      "entries": [
+        {
+          "date": "2021",
+          "title": "Investigadora agregada",
+          "detail": "Aspirante a investigadora desde 2015."
+        },
+        {
+          "date": "",
+          "title": "Edición crítica de las obras completas de Antonio Maceo",
+          "detail": "Integrante del proyecto."
+        },
+        {
+          "date": "",
+          "title": "Museo Máximo Gómez",
+          "detail": "Proyecto de montaje en República Dominicana."
+        },
+        {
+          "date": "",
+          "title": "Historia local",
+          "detail": "Evaluación de la síntesis histórica del municipio Santa Cruz del Sur."
+        },
+        {
+          "date": "",
+          "title": "Cooperación institucional",
+          "detail": "Organización y seguimiento del convenio entre el CENESEX y el Instituto de Historia de Cuba."
+        }
+      ]
+    },
+    {
+      "name": "Talleres y docencia",
+      "show": 3,
+      "entries": [
+        {
+          "date": "Mayo 2024-Diciembre 2025",
+          "title": "Emprender siendo mamá · 7 ediciones",
+          "detail": ""
+        },
+        {
+          "date": "Noviembre 2025",
+          "title": "Evento por el Día Internacional de la Mujer Emprendedora",
+          "detail": "Reyes Manso"
+        },
+        {
+          "date": "Enero-diciembre 2025",
+          "title": "Organización y docencia de más de 50 talleres para niñas, niños y adolescentes",
+          "detail": "FRC/Cheros Bar/G310/Centro Loyola"
+        },
+        {
+          "date": "Junio 2025",
+          "title": "1er Festival La primera Infancia Importa",
+          "detail": "Quinta de Los Molinos"
+        },
+        {
+          "date": "Enero 2025",
+          "title": "Taller ODS en Acción",
+          "detail": "INIE"
+        },
+        {
+          "date": "Abril 2024",
+          "title": "Taller Ecológico",
+          "detail": "Escuela Autismo Dora Alonso"
+        },
+        {
+          "date": "Marzo 2024",
+          "title": "Emprender siendo mamá",
+          "detail": "FMC Plaza"
+        },
+        {
+          "date": "Febrero 2024",
+          "title": "Taller Mis emociones y el juego",
+          "detail": "Organizado para La Isla de los afectos. Karibuni"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Mis emociones",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Vamos a sembrar",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Cuando sea grande seré",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Estimulación temprana",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Aprendiendo a cuidarnos",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Vamos a Reciclar",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller El sistema solar",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Eventos Temáticos por Halloween, Navidad, disfraces",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Tesoro escondido",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Manitos mágicas",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Un día de SPA",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "2023-2024",
+          "title": "Taller Cocina saludable",
+          "detail": "Los colores de ISA"
+        },
+        {
+          "date": "Diciembre 2023",
+          "title": "Taller Jugando con mis emociones",
+          "detail": "Organizado para el BAM, Centro Loyola"
+        },
+        {
+          "date": "24 al 28 Enero 2022",
+          "title": "Especialista principal Curso La EIS, un desafío para el sistema nacional frente a la erotización infantil.",
+          "detail": "CENESEX"
+        },
+        {
+          "date": "Noviembre 2019",
+          "title": "Tribunal en Fórum de Historia",
+          "detail": "Instituto de tecnologías y Ciencias Aplicadas"
+        },
+        {
+          "date": "24-27 febrero 2015",
+          "title": "Curso de superación nacional para profesores de la carrera de Marxismo Leninismo e Historia. Comentarios sobre las Obras Completas de Máximo Gómez y Antonio Maceo.",
+          "detail": "Universidad de Ciencias Pedagógicas Enrique José Varona."
+        },
+        {
+          "date": "21- 25 mayo 2013",
+          "title": "Tribunal de calificación en Exámenes de Ingreso a la Educación Superior.",
+          "detail": "Universidad de Holguín. Sede Celia Sánchez Manduley"
+        },
+        {
+          "date": "Enero 2013/ Julio 2013",
+          "title": "Profesora de Historia de América Latina y el Caribe II",
+          "detail": "Universidad de Holguín. Sede Celia Sánchez Manduley"
+        },
+        {
+          "date": "Enero 2013/ Julio 2013",
+          "title": "Profesora de Curso Especial José Martí.",
+          "detail": "Universidad de Holguín. Sede Celia Sánchez Manduley"
+        },
+        {
+          "date": "Septiembre 2012/ Enero 2013",
+          "title": "Profesora de Historia de Cuba",
+          "detail": "Universidad de Holguín. Sede Oscar Lucero Moya"
+        },
+        {
+          "date": "Septiembre 2012/ Enero 2013",
+          "title": "Curso de formación pedagógica básica para el ejercicio de la Docencia Universitaria.",
+          "detail": "Universidad de Holguín. Sede Oscar Lucero Moya"
+        }
+      ]
+    },
+    {
+      "name": "Publicaciones",
+      "show": 2,
+      "entries": [
+        {
+          "date": "Agosto 2022",
+          "title": "La integración de las personas con necesidades educativas especiales en la extensión universitaria",
+          "detail": "Memorias del XVI Congreso Latinoamericano y Caribeño de Extensión y Acción Social Universitaria · CONARE–OPES · ISBN 978-9977-77-441-1 · Colectivo de autores"
+        },
+        {
+          "date": "2022",
+          "title": "El CENESEX: su rol en la educación integral de la sexualidad con enfoque de género",
+          "detail": "Horizontes Educativos · Editorial Redipe · ISBN 978-1-957395-07-4 · Zailín Pérez Zaldívar, Arahazay Lami Hormaza y Livania Fuentes Moreno"
+        },
+        {
+          "date": "22 noviembre 2021",
+          "title": "Historia del Trabajo Comunitario del Cenesex",
+          "detail": "II Convencion Internacional de Ciencia y Tecnologia 2021. Universidad de Camaguey ISBN 978-959-16-4647-7 · Zailín Pérez Zaldívar; Arahazay Lami Hormaza y Livania Fuentes Moreno"
+        },
+        {
+          "date": "2021",
+          "title": "Nuevas miradas a la Guerra de los Diez Años",
+          "detail": "Libro Colección de ciencias sociales de la Editorial de la Universidad de Holguín, Conciencia Ediciones · Compilador: M. Sc. Adrián Arévalo Salazar"
+        },
+        {
+          "date": "2021",
+          "title": "La infancia amenazada: efectos de la guerra cultural y erotización temprana.",
+          "detail": "Capítulo de libro. Editorial Redipe ISBN: 978-1-951198-81-7. 20 paginas · Zailín Pérez Zaldívar; Livania Fuentes"
+        },
+        {
+          "date": "2021",
+          "title": "Guerras de Independencia en Cuba (1868-1898): una mirada múltiple",
+          "detail": "Libro Ediciones UNHIC La Habana, 2021. 275 paginas · Colectivo de autores Compiladores: M. Sc. Paul Sarmiento Blanco M. Sc. Yanilaysi Ortiz Aguilera M. Sc. Leidiedis Góngora Cruz"
+        },
+        {
+          "date": "2021",
+          "title": "Desafíos del Cenesex ante las nuevas transformaciones sociales.",
+          "detail": "Revista Contexto Latinoamericano. Año 5. 2021 ISBN 978-1-922501-32-5. Vol 8. 4 paginas · Zailín Pérez Zaldívar"
+        },
+        {
+          "date": "Marzo 2020",
+          "title": "Acciones realizadas por los gobiernos cubanos entre 1933 y 1958 encaminadas al rescate del patrimonio histórico y cultural.",
+          "detail": "Memorias Evento Recorriendo los Caminos de la Historia. · Zailín Pérez Zaldívar"
+        },
+        {
+          "date": "2018",
+          "title": "Historia Regional. Ensayos holguineros.",
+          "detail": "Libro Conciencia Ediciones, ISBN 978-959-7237-01-3 · Alejandro Torres Gómez de Cádiz Hernández y Adrián Ludet Arévalo Salazar (compiladores)"
+        },
+        {
+          "date": "26 abril 2013",
+          "title": "Los Amish, negación del progreso o cultura singular.",
+          "detail": "Memorias de la VI Conferencia Científica Internacional de la Universidad de Holguín. Editorial Universitaria. ISBN 978-959-16-2138-2 · Zailín Pérez Zaldívar, Adrián Arévalo Salazar y Celia del Carmen Hernández Arias"
+        },
+        {
+          "date": "26 abril 2013",
+          "title": "Chicoutimi: Hogar de una rama de la Universite du Quebec a Chicoutimi UQAC.",
+          "detail": "Memorias de la VI Conferencia Científica Internacional de la Universidad de Holguín. Editorial Universitaria. ISBN 978-959-16-2138-2 · Zailín Pérez Zaldívar y Celia del Carmen Hernández Arias"
+        },
+        {
+          "date": "26 octubre 2012",
+          "title": "Apuntes sobre las actividades militares del Cuerpo de Voluntarios en la Jurisdicción de Holguín durante la Guerra independentista de 1868.",
+          "detail": "Memorias VII Congreso de pensamiento. ISBN 978-959-255-088-9 · Zailín Pérez Zaldívar, Nuvia Artigas Almarales y Maria Quiñones Pantoja"
+        },
+        {
+          "date": "26 octubre 2012",
+          "title": "Violencia versus mujer, una visión desde el trabajo social.",
+          "detail": "Memorias VII Congreso de pensamiento. ISBN 978-959-255-088-9 · Zailín Pérez Zaldívar Nuvia Artigas Almarales y Maria Quiñones Pantoja"
+        },
+        {
+          "date": "31 mayo 2012",
+          "title": "El Cuerpo de Voluntarios Españoles en Holguín",
+          "detail": "Libro Editorial Académica Española. LAP LAMBERT Academic Publishing GmbH & Co. KG · Zailín Pérez Zaldívar y Alexander Abreu Pupo"
+        },
+        {
+          "date": "9 Febrero 2012",
+          "title": "Acercamiento a la ciudad de Holguín desde un análisis historiográfico de la obra de Ángela Peña Obregón.",
+          "detail": "Contribuciones a las Ciencias Sociales. Eumed.net · Zailín Pérez Zaldívar y Adrián Arévalo Salazar."
+        },
+        {
+          "date": "9 Febrero 2012",
+          "title": "Espada, Varela y Luz, una mirada desde la óptica martiana.",
+          "detail": "Contribuciones a las Ciencias Sociales. Eumed.net · Zailín Pérez Zaldívar y Alexander Abreu Pupo"
+        },
+        {
+          "date": "19 enero 2012",
+          "title": "“José Martí y el PRC: la gestación de una Guerra imprescindible y la revolución armada”",
+          "detail": "Contribuciones a las Ciencias Sociales. Eumed.net · Zailín Pérez Zaldívar y Alexander Abreu Pupo"
+        },
+        {
+          "date": "2 diciembre 2011",
+          "title": "El Cuerpo de voluntarios españoles. Apuntes para su estudio en la jurisdicción holguinera.",
+          "detail": "Contribuciones a las Ciencias Sociales. Eumed.net · Zailín Pérez Zaldívar"
+        }
+      ]
+    },
+    {
+      "name": "Prensa y televisión",
+      "show": 2,
+      "entries": [
+        {
+          "date": "6 febrero 2026",
+          "title": "Manualidades y desarrollo sostenible",
+          "detail": "Ruta 10. TV · Los colores de ISA"
+        },
+        {
+          "date": "Diciembre 2025",
+          "title": "Emprender siendo mamá",
+          "detail": "Programa Puntos cardinales. TV · Canal Caribe"
+        },
+        {
+          "date": "Noviembre 2025",
+          "title": "Día Internacional de la Mujer Emprendedora",
+          "detail": "SEMLAC · Lizandra Fariñas"
+        },
+        {
+          "date": "Septiembre 2025",
+          "title": "Emprender y maternar.",
+          "detail": "Semlac · Sara Más"
+        },
+        {
+          "date": "Agosto 2025",
+          "title": "Educación Infantil por un futuro sostenible",
+          "detail": "Cubahora · Maya Ivonne Quiroga"
+        },
+        {
+          "date": "Julio 2025",
+          "title": "Entrevista De tarde en Casa",
+          "detail": "ICRT · ICRT"
+        },
+        {
+          "date": "Junio 2025",
+          "title": "Entrevista Canal Caribe",
+          "detail": "Noticiero TVC · ICRT"
+        },
+        {
+          "date": "Mayo 2025",
+          "title": "Entrevista Revista Buenos Días",
+          "detail": "ICRT · ICRT"
+        },
+        {
+          "date": "Septiembre 2024",
+          "title": "Programa de TV Ruta 10 sobre Reciclaje.",
+          "detail": "Cubavisión"
+        },
+        {
+          "date": "Agosto 2024",
+          "title": "Lee",
+          "detail": "Casa Editora Abril · Liudmila Peña Herrera"
+        },
+        {
+          "date": "Marzo 2024",
+          "title": "Emprender siendo mamá, vencer desafíos",
+          "detail": "SEMLAC · Lizandra Fariñas"
+        },
+        {
+          "date": "Marzo 2024",
+          "title": "Madres cubanas emprendedoras sortean dificultades",
+          "detail": "IPS Cuba · Raquel Sierra"
+        },
+        {
+          "date": "Diciembre 2023",
+          "title": "Los colores de ISA: educar para la vida",
+          "detail": "SEMLAC · Lizandra Fariñas"
+        },
+        {
+          "date": "Septiembre 2023",
+          "title": "Más que un SPA infantil",
+          "detail": "Elecreativa productora · Liudmila Peña Herrera"
+        }
+      ]
+    },
+    {
+      "name": "Premios y reconocimientos",
+      "show": 2,
+      "entries": [
+        {
+          "date": "Marzo 2026",
+          "title": "Certificado de Mentoría",
+          "detail": "Reconocimiento por Rol de Mentora en Evento empresarial · Provincial"
+        },
+        {
+          "date": "14/1/2021",
+          "title": "Premio de la Academia de Ciencias de Cuba",
+          "detail": "Libro: Historia regional, ensayos holguineros. · Provincial · El cuerpo de voluntarios españoles en Holguín."
+        },
+        {
+          "date": "20/2/2014",
+          "title": "Reconocimiento",
+          "detail": "Comité Organizador II Taller Científico Cátedra Honorifica Benito Juárez · Nacional"
+        },
+        {
+          "date": "21/2/2013",
+          "title": "Reconocimiento",
+          "detail": "Comité Organizador I Taller Científico Cátedra Honorifica Benito Juárez · Nacional"
+        },
+        {
+          "date": "11/12/2012",
+          "title": "Reconocimiento",
+          "detail": "Tribunal en el XVIII Taller Científico de Pensamiento Martiano de la Facultad de Ingeniería Industria · Local"
+        },
+        {
+          "date": "21/7/2012",
+          "title": "Diploma",
+          "detail": "Mejor Graduado de la Carrera de Historia · Regional"
+        },
+        {
+          "date": "21/7/2012",
+          "title": "Diploma",
+          "detail": "Mejor Graduado Integral de la Carrera de Historia · Regional"
+        },
+        {
+          "date": "21/7/2012",
+          "title": "Diploma",
+          "detail": "Mejor Graduado en Investigaciones de la Carrera de Historia · Regional"
+        },
+        {
+          "date": "21/7/2012",
+          "title": "Diploma",
+          "detail": "Mejor Graduado como Dirigente Estudiantil de la Carrera de Historia · Regional"
+        },
+        {
+          "date": "21/7/2012",
+          "title": "Certificado",
+          "detail": "Haber cursado y aprobado satisfactoriamente la formación Pedagógica Básica para el ejercicio de la Docencia Universitaria · Provincial"
+        },
+        {
+          "date": "12/2/12",
+          "title": "Reconocimiento",
+          "detail": "I Evento Plazas Martianas · Regional · Espada, Varela y Luz, una mirada desde la óptica martiana."
+        },
+        {
+          "date": "24/1/2012",
+          "title": "Certificado",
+          "detail": "Tribunal XVII Taller Científico de Pensamiento Martiano · Institucional"
+        },
+        {
+          "date": "2012",
+          "title": "Distinción",
+          "detail": "Martiano del siglo XXI · Local"
+        },
+        {
+          "date": "6/4/2011",
+          "title": "Diploma",
+          "detail": "Ponente III Taller de programas de prevención de salud y Calidad de Vida. · Provincial · La tuberculosis, enfermedad actual."
+        },
+        {
+          "date": "28/1/2011",
+          "title": "Reconocimiento",
+          "detail": "Premio en el Concurso Martí en el III Milenio · Regional · Martí en el III Milenio"
+        },
+        {
+          "date": "14/4/2010",
+          "title": "Certificado",
+          "detail": "Destacado Jornada Científica Estudiantil · Institucional · El Cuerpo de Voluntarios en la jurisdicción holguinera."
+        },
+        {
+          "date": "19/5/2010",
+          "title": "Certificado",
+          "detail": "Mención III Taller Científico Recorriendo los caminos de la historia. · Regional · Timor Leste, una mirada histórica."
+        },
+        {
+          "date": "6/4/2010",
+          "title": "Reconocimiento",
+          "detail": "Vanguardia en las actividades agrícolas. · Institucional"
+        }
+      ]
+    },
+    {
+      "name": "Redes profesionales",
+      "show": 0,
+      "entries": [
+        {
+          "date": "",
+          "title": "Red Cubana de Mujeres Emprendedoras",
+          "detail": "Miembro de la junta directiva."
+        },
+        {
+          "date": "2023-2025",
+          "title": "Miembro de la Red Verde",
+          "detail": "Proyecto con línea ambientalista · Nacional"
+        },
+        {
+          "date": "2023-2025",
+          "title": "Miembro de la Red Cubana de Mujeres emprendedoras",
+          "detail": "Líder de un proyecto que apoya las actividades de la red · Nacional"
+        },
+        {
+          "date": "19/6/21-2025",
+          "title": "Miembro de la REDIPE",
+          "detail": "Miembro de la Red Internacional de Pedagogía · Internacional"
+        }
+      ]
+    },
+    {
+      "name": "Cursos y especialización",
+      "show": 0,
+      "entries": [
+        {
+          "date": "Enero-mar 2026",
+          "title": "Apoyo en la formación del emprendimiento femenino y políticas inclusivas.",
+          "detail": ""
+        },
+        {
+          "date": "Febrero 2026",
+          "title": "Emprendimientos y derechos de niñas, niños y adolescentes. Colaboración con Unicef.",
+          "detail": ""
+        },
+        {
+          "date": "Noviembre 2025",
+          "title": "Taller de Mapeo de Eventos y Buenas Prácticas. Proyecto NAE.",
+          "detail": ""
+        },
+        {
+          "date": "Mayo 2025",
+          "title": "Presencia con propósito, RRSS para emprendedores. RCME. INIE",
+          "detail": ""
+        },
+        {
+          "date": "Abril 2025",
+          "title": "Comunicación inclusiva. RCME. UNICEF",
+          "detail": ""
+        },
+        {
+          "date": "Marzo 2025",
+          "title": "Taller sobre Financiamientos. RCME. UNICEF.",
+          "detail": ""
+        },
+        {
+          "date": "Abril 2024",
+          "title": "Curso sobre manejo de Redes Sociales. FacCom-Colmenita de Cuba",
+          "detail": ""
+        },
+        {
+          "date": "Marzo 2024",
+          "title": "Taller Mujeres que inspiran. Cubaemprende",
+          "detail": ""
+        },
+        {
+          "date": "Marzo 2024",
+          "title": "Taller Comunicación sin etiquetas, comunicación inclusiva. IIPJM, UNICEF, Sistema de Naciones Unidas, UNESCO",
+          "detail": ""
+        },
+        {
+          "date": "Marzo 2024",
+          "title": "Taller sobre Marketing digital con Carlos Arce. Centro Loyola",
+          "detail": ""
+        },
+        {
+          "date": "Noviembre 2023",
+          "title": "Taller sobre copas menstruales, Embajada de los Países Bajos. Red Cubana de Mujeres emprendedoras.",
+          "detail": ""
+        },
+        {
+          "date": "Noviembre 2022",
+          "title": "Curso EIS en entornos virtuales",
+          "detail": ""
+        },
+        {
+          "date": "Noviembre 2022",
+          "title": "Curso Recursos teóricos y metodológicos para el trabajo con la infancia y la juventud desde sus sexualidades.",
+          "detail": ""
+        },
+        {
+          "date": "Septiembre 2022",
+          "title": "Seminario de formación a distancia “Espacio y memoria: pasados y violencia política en América Latina”",
+          "detail": ""
+        },
+        {
+          "date": "Mayo 2022",
+          "title": "Jornada Internacional: Violencia escolar y digital. Mecanismos de mediación",
+          "detail": ""
+        },
+        {
+          "date": "Abril 2022",
+          "title": "Presupuesto de proyectos, herramientas para la conciliación y aprobación del Plan de Ciencia, Tecnología e Innovación.",
+          "detail": ""
+        },
+        {
+          "date": "Marzo 2022",
+          "title": "Curso Pre-congreso CESJ Violencias de género y sexualidades no hegemónicas.",
+          "detail": ""
+        },
+        {
+          "date": "Marzo 26, 2022",
+          "title": "Curso Los criterios de evaluación del aprendizaje en Educación",
+          "detail": ""
+        },
+        {
+          "date": "Marzo 26, 2022",
+          "title": "Curso indicadores de gestión y calidad en la Educación Superior.",
+          "detail": ""
+        },
+        {
+          "date": "Febrero 2022",
+          "title": "Seminario de formación a distancia “Memorias colectivas y perspectivas feministas”",
+          "detail": ""
+        },
+        {
+          "date": "Desde septiembre de 2021 · En curso",
+          "title": "Especialización Memorias colectivas, Derechos Humanos y resistencias",
+          "detail": ""
+        },
+        {
+          "date": "17 marzo 2015",
+          "title": "Maestría en Historia y Cultura en Cuba",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Religión y cultura popular",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Pensamiento cubano",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Patrimonio e identidad cultural",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Estudios regionales",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Fundamentos estéticos de la cultura cubana",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Teoría historiográfica",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Procesos étnicos migratorio y demográficos en Cuba",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Desarrollo local e inclusión social",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Patrimonio cultural campesino y socio-ambiental",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Metodología de la investigación",
+          "detail": ""
+        },
+        {
+          "date": "Enero 2013-17 marzo 2015",
+          "title": "Teoría de la cultura",
+          "detail": ""
+        },
+        {
+          "date": "14 enero 2013/16 enero 2013",
+          "title": "Historia comparada de Santo Domingo, Venezuela y Cuba, siglos XVII-XVIII",
+          "detail": ""
+        },
+        {
+          "date": "5 octubre 2012/12 abril 2013",
+          "title": "Procesos Históricos Fundamentales",
+          "detail": ""
+        },
+        {
+          "date": "8 octubre 2012/ 29 noviembre 2012",
+          "title": "Nacionalismo europeo en el siglo XX",
+          "detail": ""
+        },
+        {
+          "date": "25 septiembre 2012/ 28 noviembre 2012",
+          "title": "Visiones y omisiones de la República Cubana 1902-1958",
+          "detail": ""
+        },
+        {
+          "date": "9 octubre 2012/ 30 noviembre 2012",
+          "title": "Pensamiento jurídico cubano en las dos primeras décadas republicanas.",
+          "detail": ""
+        },
+        {
+          "date": "Abril 2012",
+          "title": "Taller de Historia Social",
+          "detail": ""
+        },
+        {
+          "date": "Febrero 2011",
+          "title": "Taller La Brasilera: enfoque de género.",
+          "detail": ""
+        },
+        {
+          "date": "1 noviembre 2010/ 23 diciembre 2010",
+          "title": "Curso Historia del pensamiento jurídico cubano en el siglo XIX.",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "name": "Encuentros y acción social",
+      "show": 0,
+      "entries": [
+        {
+          "date": "Febrero 2026",
+          "title": "Desde el Box, evento empresarial. Rol de mentoría.",
+          "detail": "Cubaemprende"
+        },
+        {
+          "date": "Noviembre-diciembre 2025",
+          "title": "Semana de la Cultura Británica",
+          "detail": "Santa Fé"
+        },
+        {
+          "date": "Octubre 2025",
+          "title": "Walk the Talk. Semana Modo Naranja Embajada Países Bajos",
+          "detail": "La Mina"
+        },
+        {
+          "date": "Febrero 2025",
+          "title": "Infancia y Comunicación",
+          "detail": "Centro Espacios Adolescentes"
+        },
+        {
+          "date": "Marzo 2024",
+          "title": "Diálogos sobre emprendimiento femenino",
+          "detail": "Red de Emprendimiento de la Universidad de la Habana"
+        },
+        {
+          "date": "Febrero 2024",
+          "title": "II Encuentro entre investigadores y emprendedores sobre infancias y adolescencias.",
+          "detail": "Fundación Ludwig de Cuba"
+        },
+        {
+          "date": "Febrero 2024",
+          "title": "La Isla de los afectos",
+          "detail": "Karibuni PDL"
+        },
+        {
+          "date": "Febrero 2024",
+          "title": "Desde el Box",
+          "detail": "Cubaemprende"
+        },
+        {
+          "date": "Febrero 2024",
+          "title": "Ellas Hablan",
+          "detail": "FAC"
+        },
+        {
+          "date": "Diciembre 2023",
+          "title": "Jornada de activismo por la No violencia vs las mujeres y las niñas",
+          "detail": "Editorial de la Mujer"
+        },
+        {
+          "date": "Diciembre 2023",
+          "title": "Acciones de aseo y alimentación a personas sin hogar",
+          "detail": "San Egidio"
+        },
+        {
+          "date": "Diciembre 2023",
+          "title": "BAM",
+          "detail": "Centro Loyola"
+        },
+        {
+          "date": "Noviembre 2023",
+          "title": "Actividad festiva en Hogar de niños sin amparo familiar",
+          "detail": "Hogar 240 La Lisa"
+        },
+        {
+          "date": "7 y 8 julio 2022",
+          "title": "XII Congreso Internacional de Educación y Pedagogía (Cidep). VII Simposio Internacional “Lengua, cultura y educación en la diversidad” (SILCE)",
+          "detail": "Evento virtual"
+        },
+        {
+          "date": "26 al 29 de octubre del 2021",
+          "title": "XVI Congreso Latinoamericano y caribeño de Extensión y Acción social Universitaria",
+          "detail": ""
+        },
+        {
+          "date": "26, 27 y 28 de mayo 2021",
+          "title": "Adolescer 2021",
+          "detail": "Evento virtual"
+        },
+        {
+          "date": "19 Mayo 2021",
+          "title": "Convención Internacional Varona 2021. VI Coloquio de la Primera infancia. Evento base Universidad 2022.",
+          "detail": "Evento virtual"
+        },
+        {
+          "date": "Abril 2021",
+          "title": "10ma Conferencia Científica Internacional Uho",
+          "detail": "Evento virtual"
+        },
+        {
+          "date": "25-27 Febrero 2021",
+          "title": "VI Conferencia Científico Metodológica del Cenesex",
+          "detail": "Evento virtual"
+        },
+        {
+          "date": "Marzo 2020",
+          "title": "Evento Nacional Recorriendo los caminos de la historia.",
+          "detail": "Universidad de Holguin"
+        },
+        {
+          "date": "Abril 2019",
+          "title": "Taller Internacional Problemas Teóricos y Prácticos de la Historia Regional y Local.",
+          "detail": "Palacio de los Capitanes Generales"
+        },
+        {
+          "date": "Octubre 2019",
+          "title": "3er Simposio Revolución Cubana Génesis y desarrollo histórico",
+          "detail": "Palacio de convenciones"
+        },
+        {
+          "date": "Del 14 al 15 de enero de 2016",
+          "title": "XVIII Taller sobre las Guerras de Independencia en Cuba",
+          "detail": "Casa Natal de Calixto García"
+        },
+        {
+          "date": "Abril 2015",
+          "title": "XI Taller Internacional Problemas Teóricos y Prácticos de la Historia Regional y Local.",
+          "detail": "Instituto de Historia de Cuba"
+        },
+        {
+          "date": "Mayo 2015",
+          "title": "Coloquio Internacional La Guerra Necesaria. Organización e inicio.",
+          "detail": "Centro de estudios martianos"
+        },
+        {
+          "date": "Octubre 2015",
+          "title": "1er Simposio Revolución Cubana Génesis y desarrollo histórico",
+          "detail": "Palacio de Convenciones"
+        },
+        {
+          "date": "24-27 febrero 2015",
+          "title": "Curso de superación nacional para profesores de la carrera de Marxismo Leninismo e Historia.",
+          "detail": "Ciudad Libertad"
+        },
+        {
+          "date": "3 Abril 2015",
+          "title": "XIII Taller Internacional de problemas teóricos, metodológicos y prácticos de Historia Regional y Local",
+          "detail": "Instituto de Historia de Cuba"
+        },
+        {
+          "date": "18 marzo 2015",
+          "title": "III Taller Científico Cátedra Honorífica Benito Juárez.",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "13-21 Febrero 2015",
+          "title": "Feria Internacional del Libro",
+          "detail": "Complejo Morro-Cabaña"
+        },
+        {
+          "date": "7-11 Abril 2014",
+          "title": "I Taller Internacional de estudios histórico-políticos interdisciplinarios y comparados sobre América Latina, VI Coloquio sobre estudios políticos y sociales interdisciplinarios, VIII Taller de estudios políticos y sociales comparados y II Taller sobre estética, política, cultura e identidad",
+          "detail": "Universidad de La Habana"
+        },
+        {
+          "date": "20 marzo 2014",
+          "title": "II Taller Científico Cátedra Honorífica Benito Juárez.",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "Febrero 2014",
+          "title": "Feria Internacional del Libro",
+          "detail": "Complejo Morro-Cabaña"
+        },
+        {
+          "date": "17-19 Enero 2014",
+          "title": "XXIV Evento Nacional sobre Guerras de Independencia",
+          "detail": "Museo Casa Natal de Calixto García"
+        },
+        {
+          "date": "2-5 Julio 2013",
+          "title": "VII Encuentro Internacional de Estudios Sociorreligiosos",
+          "detail": "Hotel Nacional de Cuba"
+        },
+        {
+          "date": "15-17 Mayo 2013",
+          "title": "Encuentro: Los derroteros historiográficos cubanos en el siglo XXI",
+          "detail": "UNEAC"
+        },
+        {
+          "date": "24-26 de abril",
+          "title": "VI Conferencia Científica Internacional",
+          "detail": "Playa Guardalavaca"
+        },
+        {
+          "date": "27-29 Marzo 2013",
+          "title": "XII Taller Internacional de problemas teóricos, metodológicos y prácticos de Historia Regional y Local",
+          "detail": "Instituto de Historia de Cuba"
+        },
+        {
+          "date": "21 marzo 2013",
+          "title": "VI Taller Científico “Recorriendo los caminos de la Historia”",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "21 marzo 2013",
+          "title": "I Taller Científico Cátedra Honorífica Benito Juárez.",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "21 febrero 2013",
+          "title": "I Festival de alumnos ayudantes.",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "14-19 enero 2013",
+          "title": "XXXI Jornada de la Cultura Holguinera",
+          "detail": "Provincia Holguín"
+        },
+        {
+          "date": "15-17 Enero 2013",
+          "title": "XXIII Evento Nacional sobre Guerras de Independencia",
+          "detail": "Museo Casa Natal de Calixto García"
+        },
+        {
+          "date": "24-30 Octubre 2012",
+          "title": "XVIII Fiesta de la Cultura Iberoamericana",
+          "detail": "Casa de la Cultura Iberoamericana"
+        },
+        {
+          "date": "26 Octubre 2012",
+          "title": "VII Congreso Iberoamericano de Pensamiento",
+          "detail": "Hotel Pernik"
+        },
+        {
+          "date": "Mayo 2012",
+          "title": "Feria Internacional del Libro",
+          "detail": "Biblioteca Provincial Alex Urquiola"
+        },
+        {
+          "date": "1 marzo 2012",
+          "title": "Jornada Científica Estudiantil de la Facultad de Humanidades",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "13 febrero 2012",
+          "title": "I Encuentro Regional de Plazas Martianas",
+          "detail": "Sociedad Cultural José Martí Guantánamo"
+        },
+        {
+          "date": "Enero 2012",
+          "title": "Evento Martiano de la Facultad de Humanidades",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "17 de enero 2012",
+          "title": "XXII Evento Nacional sobre Guerras de Independencia",
+          "detail": "Museo Casa Natal de Calixto García"
+        },
+        {
+          "date": "27 Octubre 2011",
+          "title": "Evento Milenio Abierto",
+          "detail": "Casa de la Cultura Iberoamericana"
+        },
+        {
+          "date": "26 Octubre 2011",
+          "title": "Evento Nacional sobre esclavitud",
+          "detail": "UNEAC Nacional"
+        },
+        {
+          "date": "2011",
+          "title": "V Conferencia Científica Internacional",
+          "detail": "Hotel Atlántico. Playa Guardalavaca"
+        },
+        {
+          "date": "Mayo 2011",
+          "title": "XI Taller Internacional de problemas teóricos, metodológicos y prácticos de Historia Regional y Local",
+          "detail": "Instituto de Historia de Cuba"
+        },
+        {
+          "date": "9 mayo 2011",
+          "title": "III Jornada Científica Internacional de Historia",
+          "detail": "Instituto de Historia de Cuba"
+        },
+        {
+          "date": "Mayo 2011",
+          "title": "Jornada Científica Estudiantil de la Facultad de Humanidades",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "Abril 2011",
+          "title": "III Taller Provincial de programas de prevención de Salud, Calidad de Vida y Trabajo Comunitario",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "Enero 2011",
+          "title": "Evento Martiano de la Facultad de Humanidades",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "28 enero 2011",
+          "title": "Concurso Martí en el III Milenio",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "15 de enero 2011",
+          "title": "XXII Evento Nacional sobre Guerras de Independencia",
+          "detail": "Museo Casa Natal de Calixto García"
+        },
+        {
+          "date": "14 diciembre 2010",
+          "title": "III Evento Científico de Pensamiento Martiano",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "Octubre 2010",
+          "title": "VI Congreso Iberoamericano de Pensamiento",
+          "detail": "Hotel Pernik"
+        },
+        {
+          "date": "Mayo 2010",
+          "title": "Jornada Científica Estudiantil de la Facultad de Humanidades",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "Enero 2010",
+          "title": "Evento Martiano de la Facultad de Humanidades",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "Octubre 2009",
+          "title": "V Congreso Iberoamericano de Pensamiento",
+          "detail": "Hotel Pernik"
+        },
+        {
+          "date": "Mayo 2009",
+          "title": "X Taller Científico Provincial de Preparación para la Defensa",
+          "detail": "Universidad de Holguín"
+        },
+        {
+          "date": "Enero 2009",
+          "title": "Evento Martiano de la Facultad de Humanidades",
+          "detail": "Universidad de Holguín"
+        }
+      ]
+    },
+    {
+      "name": "Tribunales y evaluación",
+      "show": 0,
+      "entries": [
+        {
+          "date": "Jul 2022",
+          "title": "Oponente en dos defensas de la maestría Sexología y Sociedad",
+          "detail": "Prevención del embarazo en adolescentes e influencia de la música y los videoclips en la sexualidad adolescente."
+        },
+        {
+          "date": "Jul 2013",
+          "title": "Cuatro tribunales de diploma en la Universidad de Holguín",
+          "detail": "Secretaria en tres defensas y vocal en una. Temas de historia social, migración, movimientos políticos y artesanía holguinera."
+        },
+        {
+          "date": "May – jun 2013",
+          "title": "Calificación de exámenes de ingreso a la educación superior",
+          "detail": "Universidad de Holguín"
+        }
+      ]
+    },
+    {
+      "name": "Competencias",
+      "show": 3,
+      "entries": [
+        {
+          "date": "Comunicación",
+          "title": "Gestión de redes sociales, creación de contenidos y comunicación inclusiva",
+          "detail": ""
+        },
+        {
+          "date": "Gestión",
+          "title": "Liderazgo de equipos, organización de talleres y resolución de problemas",
+          "detail": ""
+        },
+        {
+          "date": "Idiomas",
+          "title": "Inglés básico",
+          "detail": ""
+        }
+      ]
+    }
+  ]
+}

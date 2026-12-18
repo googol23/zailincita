@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{name} · Currículum</title>
+<meta name="description" content="{brief}. {bio}">
+<style>{css}</style>
+</head>
+<body id="inicio">
+<nav aria-label="Secciones">
+<a href="#s1">Experiencia</a><a href="#s4">Talleres</a><a href="#s5">Publicaciones</a><a href="#s7">Premios</a>
+<button type="button" onclick="window.print()">Imprimir / PDF</button>
+</nav>
+<header>
+<div>
+<small>Currículum vitae &nbsp; / &nbsp; Cuba</small>
+<h1>{name}</h1>
+<strong>{brief}</strong>
+<p>{bio}</p>
+<a href="https://orcid.org/{orcid}">ORCID &nbsp; {orcid} ↗</a>
+</div>
+<svg viewBox="0 0 240 250" aria-hidden="true">
+<defs><pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V6" stroke="#1b222a" stroke-width="2"/></pattern></defs>
+<circle cx="127" cy="127" r="109" fill="none" stroke="#566873"/>
+<circle cx="169" cy="69" r="43" fill="#efac79"/>
+<path d="M121 213Q40 208 23 115Q109 114 121 213" fill="#96bfd6"/>
+<path d="M121 213Q40 208 23 115Q109 114 121 213" fill="url(#lines)"/>
+<path d="M121 213Q131 113 220 115Q195 208 121 213" fill="#84bcae"/>
+<path d="M121 213Q36 134 72 36Q156 108 121 213" fill="#c6dfee"/>
+<path d="M121 232Q126 153 85 65M121 213L49 141M121 213L196 139" fill="none" stroke="#283742" stroke-width="2"/>
+</svg>
+</header>
+<main>{sections}</main>
+<footer><a href="#inicio">Volver arriba ↑</a></footer>
+<script>
+const panels = [...document.querySelectorAll('details')];
+let closed = [];
+window.addEventListener('beforeprint', () => {{
+  closed = panels.filter(panel => !panel.open);
+  closed.forEach(panel => panel.open = true);
+}});
+window.addEventListener('afterprint', () => closed.forEach(panel => panel.open = false));
+</script>
+</body></html>
